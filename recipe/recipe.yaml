@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dbf
-  version: 0.99.11
+  version: "0.99.12"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 2169c05252c0efbe897f346f0683326ec25854beab1d0c6430df6e903a57b315
+  sha256: 80309faad0a2672992b3ddeef6667fd098121840f3fae029fa7b5ec286205e10
 
 build:
   number: 0
