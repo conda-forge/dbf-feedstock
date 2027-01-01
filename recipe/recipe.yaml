@@ -24,6 +24,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - aenum
+    - enhlib
 
 tests:
   - python:
